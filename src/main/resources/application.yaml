@@ -1,1 +1,14 @@
-spring.application.name=EurikaService
+server:
+  port: 8761
+
+spring:
+  application:
+    name: EurekaService
+
+eureka:
+  instance:
+    prefer-ip-address: false
+    hostname: localhost
+  client:
+    register-with-eureka: false
+    fetch-registry: false

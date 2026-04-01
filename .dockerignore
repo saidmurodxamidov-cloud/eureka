@@ -1,0 +1,42 @@
+# Maven build output
+target/
+*.jar
+*.war
+
+# Maven / build cache
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Logs
+*.log
+logs/
+
+# Docker
+Dockerfile
+docker-compose.yml
+
+# Test reports
+surefire-reports/
+test-output/
+
+# Temporary filesx
+*.tmp
+*.swp
+*.bak
